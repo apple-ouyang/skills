@@ -1,6 +1,7 @@
 ---
 name: pdf
-description: Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.
+description: >-
+  处理 PDF 文件的读取、提取、转换、编辑与生成：提取正文与表格、PDF 转 Markdown、合并/拆分、旋转、加水印、填表单、加解密、抽图与扫描件 OCR。用户提到 `.pdf` 文件，或说「看下这个 PDF」「PDF 转 md」「合并 PDF」「拆分 PDF」「填 PDF 表单」「生成 PDF」「PDF OCR」时使用。不用于只按整本书提炼学习 TODO 的长文拆书。
 license: Complete terms in LICENSE.txt
 ---
 

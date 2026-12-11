@@ -1,6 +1,7 @@
 ---
 name: pptx
-description: "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \"deck,\" \"slides,\" \"presentation,\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill."
+description: >-
+  处理 `.pptx` / `.potx` 幻灯片文件：新建演示文稿、提取文字与内容、修改版式与文案、合并拆分或套用模板。用户提到 `.pptx` / `.potx` 文件，或说「做个 PPT」「改下 PPT」「读下 PPT 内容」「提取 PPT 文字」「做幻灯片/演讲稿」时使用。不用于生成单页可视化 HTML。
 license: Complete terms in LICENSE.txt
 ---
 

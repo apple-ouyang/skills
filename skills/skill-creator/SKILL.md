@@ -1,6 +1,7 @@
 ---
 name: skill-creator
-description: Use to create or edit a Skill, refine its trigger description or workflow, and run prompt-based evals.
+description: >-
+  创建、改写或优化本地自研 Skill，调整触发描述与执行流程，或做 prompt-based eval 验证。用户说「写个 skill」「新建 skill」「搓个 skill」「做成一个 skill」「改下 skill」「维护 skill」「优化 skill 触发词/流程」时使用。不用于寻找和安装第三方 skill、更新已装 skill 上游，也不用于改 AGENTS.md。
 ---
 
 # Skill Creator
