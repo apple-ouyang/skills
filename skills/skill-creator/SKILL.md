@@ -1,7 +1,7 @@
 ---
 name: skill-creator
 description: >-
-  创建、改写或优化本地自研 Skill，调整触发描述与执行流程，或做 prompt-based eval 验证。用户说「写个 skill」「新建 skill」「搓个 skill」「做成一个 skill」「改下 skill」「维护 skill」「优化 skill 触发词/流程」时使用。不用于寻找和安装第三方 skill、更新已装 skill 上游，也不用于改 AGENTS.md。
+  新建、改写、重构或批量优化本地 Skill（含拆分脚本/参考资料、调整触发描述与评测）。用户说「做/新建/改/维护/重构 skill」「把流程做成 skill」「优化 skill 触发词」「批量优化本地 skill」时使用。不用于安装/更新第三方 skill 或整改 AGENTS.md。
 ---
 
 # Skill Creator

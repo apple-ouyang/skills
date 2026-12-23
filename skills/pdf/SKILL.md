@@ -1,7 +1,7 @@
 ---
 name: pdf
 description: >-
-  处理 PDF 文件的读取、提取、转换、编辑与生成：提取正文与表格、PDF 转 Markdown、合并/拆分、旋转、加水印、填表单、加解密、抽图与扫描件 OCR。用户提到 `.pdf` 文件，或说「看下这个 PDF」「PDF 转 md」「合并 PDF」「拆分 PDF」「填 PDF 表单」「生成 PDF」「PDF OCR」时使用。不用于只按整本书提炼学习 TODO 的长文拆书。
+  处理 PDF 文件的读取、提取正文/表格、转 Markdown、合并/拆分、旋转、加水印、填表单、加解密、抽图与扫描件 OCR。用户提到 .pdf 或要求对 PDF 做上述处理时使用。不用于按整本书提炼学习 TODO 的长文拆书。
 license: Complete terms in LICENSE.txt
 ---
 
